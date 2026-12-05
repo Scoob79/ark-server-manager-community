@@ -2,7 +2,7 @@
 
 Cette publication est une version communautaire non officielle d’ARK Server Manager (ASM).
 
-Le dépôt historique de l’outil semble ne plus être maintenu par son développeur. Cette version est publiée afin de permettre l’étude, la vérification et la maintenance indépendante du code.
+Le dépôt historique de l’outil semble ne plus être maintenu par son développeur. Le dépôt historique contient toutefois déjà une branche `source` avec le code C#, les projets Visual Studio et la solution d’origine : [source originale](https://github.com/Bletch1971/ServerManagers/tree/source/src). Cette publication est une version compilée et optimisée à partir de cette base, et non une récupération prétendue d’un code absent.
 
 ## Modification apportée
 
@@ -22,8 +22,8 @@ Cette version est supérieure à la dernière version historique `1.1.447.1`. El
 
 ## Contenu
 
-- `source/` : projet source reconstruit et modifié ;
-- `decompiled/` : code décompilé issu des binaires historiques ;
+- `source/` : copie de travail du code source public, avec la modification ciblée ;
+- `decompiled/` : éléments décompilés utilisés pour comparer et valider les binaires historiques ;
 - `release/` : package complet compilé, sans configuration personnelle ;
 - `LICENSE` : licence MIT conservée ;
 - `versions.json` : suivi local de la livraison.

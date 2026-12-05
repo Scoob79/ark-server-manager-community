@@ -1,0 +1,246 @@
+<Project Sdk="Microsoft.NET.Sdk.WindowsDesktop">
+  <PropertyGroup>
+    <AssemblyName>ARK Server Manager</AssemblyName>
+    <GenerateAssemblyInfo>False</GenerateAssemblyInfo>
+    <OutputType>WinExe</OutputType>
+    <UseWPF>True</UseWPF>
+    <TargetFramework>net462</TargetFramework>
+  </PropertyGroup>
+  <PropertyGroup>
+    <LangVersion>12.0</LangVersion>
+    <AllowUnsafeBlocks>True</AllowUnsafeBlocks>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ApplicationIcon>app.ico</ApplicationIcon>
+    <RootNamespace />
+  </PropertyGroup>
+  <ItemGroup>
+    <None Remove="windows\versionfeedwindow.baml" />
+    <None Remove="art\folderimport.ico" />
+    <None Remove="art\filter.ico" />
+    <None Remove="windows\autoupdatewindow.baml" />
+    <None Remove="art\help.ico" />
+    <None Remove="art\validate.ico" />
+    <None Remove="art\statusbad.ico" />
+    <None Remove="art\drag.ico" />
+    <None Remove="art\checked.ico" />
+    <None Remove="art\players.ico" />
+    <None Remove="art\shortcut.ico" />
+    <None Remove="art\statusoff.ico" />
+    <None Remove="windows\customconfigdatawindow.baml" />
+    <None Remove="windows\playerprofilewindow.baml" />
+    <None Remove="windows\moddetailswindow.baml" />
+    <None Remove="art\document.ico" />
+    <None Remove="art\paste.ico" />
+    <None Remove="windows\tribeprofilewindow.baml" />
+    <None Remove="art\plugin.ico" />
+    <None Remove="usercontrols\globalsettingscontrol.baml" />
+    <None Remove="windows\shutdownwindow.baml" />
+    <None Remove="art\folderexport.ico" />
+    <None Remove="art\reload.ico" />
+    <None Remove="windows\openrconwindow.baml" />
+    <None Remove="art\command.ico" />
+    <None Remove="art\noavatar.png" />
+    <None Remove="windows\playerlistwindow.baml" />
+    <None Remove="art\donate.png" />
+    <None Remove="art\edit.ico" />
+    <None Remove="windows\datadirectorywindow.baml" />
+    <None Remove="windows\profilesyncwindow.baml" />
+    <None Remove="windows\pluginswindow.baml" />
+    <None Remove="art\unchecked.ico" />
+    <None Remove="art\favicon.ico" />
+    <None Remove="art\down.ico" />
+    <None Remove="windows\findsettingwindow.baml" />
+    <None Remove="art\servers.ico" />
+    <None Remove="windows\progresswindow.baml" />
+    <None Remove="art\statusunknown.ico" />
+    <None Remove="art\save.ico" />
+    <None Remove="art\settings.ico" />
+    <None Remove="windows\rconwindow.baml" />
+    <None Remove="windows\settingswindow.baml" />
+    <None Remove="windows\servermonitorwindow.baml" />
+    <None Remove="windows\gamedatawindow.baml" />
+    <None Remove="art\statusstarting.ico" />
+    <None Remove="windows\processoraffinitywindow.baml" />
+    <None Remove="windows\mainwindow.baml" />
+    <None Remove="art\statusgood.ico" />
+    <None Remove="art\start.ico" />
+    <None Remove="art\folderopen.ico" />
+    <None Remove="usercontrols\serversettingscontrol.baml" />
+    <None Remove="art\changenotes.ico" />
+    <None Remove="art\collapse.ico" />
+    <None Remove="art\steam.ico" />
+    <None Remove="art\statuson.ico" />
+    <None Remove="windows\commandlinewindow.baml" />
+    <None Remove="art\up.ico" />
+    <None Remove="art\droparrow.ico" />
+    <None Remove="art\expand.ico" />
+    <None Remove="art\discord.ico" />
+    <None Remove="art\refresh.ico" />
+    <None Remove="art\website.ico" />
+    <None Remove="art\copy.ico" />
+    <None Remove="art\logs.ico" />
+    <None Remove="art\folderdelete.ico" />
+    <None Remove="art\download.ico" />
+    <None Remove="windows\adduserwindow.baml" />
+    <None Remove="art\delete.ico" />
+    <None Remove="windows\workshopfileswindow.baml" />
+    <None Remove="windows\worldsaverestorewindow.baml" />
+    <None Remove="art\restart.ico" />
+    <None Remove="art\zip.ico" />
+    <None Remove="art\statuswarning.ico" />
+    <None Remove="art\find.ico" />
+    <None Remove="art\add.ico" />
+    <None Remove="art\stop.ico" />
+    <None Remove="art\cancel.ico" />
+    <EmbeddedResource Include="windows\versionfeedwindow.baml" LogicalName="windows/versionfeedwindow.baml" />
+    <EmbeddedResource Include="art\folderimport.ico" LogicalName="art/folderimport.ico" />
+    <EmbeddedResource Include="art\filter.ico" LogicalName="art/filter.ico" />
+    <EmbeddedResource Include="windows\autoupdatewindow.baml" LogicalName="windows/autoupdatewindow.baml" />
+    <EmbeddedResource Include="art\help.ico" LogicalName="art/help.ico" />
+    <EmbeddedResource Include="art\validate.ico" LogicalName="art/validate.ico" />
+    <EmbeddedResource Include="art\statusbad.ico" LogicalName="art/statusbad.ico" />
+    <EmbeddedResource Include="art\drag.ico" LogicalName="art/drag.ico" />
+    <EmbeddedResource Include="art\checked.ico" LogicalName="art/checked.ico" />
+    <EmbeddedResource Include="art\players.ico" LogicalName="art/players.ico" />
+    <EmbeddedResource Include="art\shortcut.ico" LogicalName="art/shortcut.ico" />
+    <EmbeddedResource Include="art\statusoff.ico" LogicalName="art/statusoff.ico" />
+    <EmbeddedResource Include="windows\customconfigdatawindow.baml" LogicalName="windows/customconfigdatawindow.baml" />
+    <EmbeddedResource Include="windows\playerprofilewindow.baml" LogicalName="windows/playerprofilewindow.baml" />
+    <EmbeddedResource Include="windows\moddetailswindow.baml" LogicalName="windows/moddetailswindow.baml" />
+    <EmbeddedResource Include="art\document.ico" LogicalName="art/document.ico" />
+    <EmbeddedResource Include="art\paste.ico" LogicalName="art/paste.ico" />
+    <EmbeddedResource Include="windows\tribeprofilewindow.baml" LogicalName="windows/tribeprofilewindow.baml" />
+    <EmbeddedResource Include="art\plugin.ico" LogicalName="art/plugin.ico" />
+    <EmbeddedResource Include="usercontrols\globalsettingscontrol.baml" LogicalName="usercontrols/globalsettingscontrol.baml" />
+    <EmbeddedResource Include="windows\shutdownwindow.baml" LogicalName="windows/shutdownwindow.baml" />
+    <EmbeddedResource Include="art\folderexport.ico" LogicalName="art/folderexport.ico" />
+    <EmbeddedResource Include="art\reload.ico" LogicalName="art/reload.ico" />
+    <EmbeddedResource Include="windows\openrconwindow.baml" LogicalName="windows/openrconwindow.baml" />
+    <EmbeddedResource Include="art\command.ico" LogicalName="art/command.ico" />
+    <EmbeddedResource Include="art\noavatar.png" LogicalName="art/noavatar.png" />
+    <EmbeddedResource Include="windows\playerlistwindow.baml" LogicalName="windows/playerlistwindow.baml" />
+    <EmbeddedResource Include="art\donate.png" LogicalName="art/donate.png" />
+    <EmbeddedResource Include="art\edit.ico" LogicalName="art/edit.ico" />
+    <EmbeddedResource Include="windows\datadirectorywindow.baml" LogicalName="windows/datadirectorywindow.baml" />
+    <EmbeddedResource Include="windows\profilesyncwindow.baml" LogicalName="windows/profilesyncwindow.baml" />
+    <EmbeddedResource Include="windows\pluginswindow.baml" LogicalName="windows/pluginswindow.baml" />
+    <EmbeddedResource Include="art\unchecked.ico" LogicalName="art/unchecked.ico" />
+    <EmbeddedResource Include="art\favicon.ico" LogicalName="art/favicon.ico" />
+    <EmbeddedResource Include="art\down.ico" LogicalName="art/down.ico" />
+    <EmbeddedResource Include="windows\findsettingwindow.baml" LogicalName="windows/findsettingwindow.baml" />
+    <EmbeddedResource Include="art\servers.ico" LogicalName="art/servers.ico" />
+    <EmbeddedResource Include="windows\progresswindow.baml" LogicalName="windows/progresswindow.baml" />
+    <EmbeddedResource Include="art\statusunknown.ico" LogicalName="art/statusunknown.ico" />
+    <EmbeddedResource Include="art\save.ico" LogicalName="art/save.ico" />
+    <EmbeddedResource Include="art\settings.ico" LogicalName="art/settings.ico" />
+    <EmbeddedResource Include="windows\rconwindow.baml" LogicalName="windows/rconwindow.baml" />
+    <EmbeddedResource Include="windows\settingswindow.baml" LogicalName="windows/settingswindow.baml" />
+    <EmbeddedResource Include="windows\servermonitorwindow.baml" LogicalName="windows/servermonitorwindow.baml" />
+    <EmbeddedResource Include="windows\gamedatawindow.baml" LogicalName="windows/gamedatawindow.baml" />
+    <EmbeddedResource Include="art\statusstarting.ico" LogicalName="art/statusstarting.ico" />
+    <EmbeddedResource Include="windows\processoraffinitywindow.baml" LogicalName="windows/processoraffinitywindow.baml" />
+    <EmbeddedResource Include="windows\mainwindow.baml" LogicalName="windows/mainwindow.baml" />
+    <EmbeddedResource Include="art\statusgood.ico" LogicalName="art/statusgood.ico" />
+    <EmbeddedResource Include="art\start.ico" LogicalName="art/start.ico" />
+    <EmbeddedResource Include="art\folderopen.ico" LogicalName="art/folderopen.ico" />
+    <EmbeddedResource Include="usercontrols\serversettingscontrol.baml" LogicalName="usercontrols/serversettingscontrol.baml" />
+    <EmbeddedResource Include="art\changenotes.ico" LogicalName="art/changenotes.ico" />
+    <EmbeddedResource Include="art\collapse.ico" LogicalName="art/collapse.ico" />
+    <EmbeddedResource Include="art\steam.ico" LogicalName="art/steam.ico" />
+    <EmbeddedResource Include="art\statuson.ico" LogicalName="art/statuson.ico" />
+    <EmbeddedResource Include="windows\commandlinewindow.baml" LogicalName="windows/commandlinewindow.baml" />
+    <EmbeddedResource Include="art\up.ico" LogicalName="art/up.ico" />
+    <EmbeddedResource Include="art\droparrow.ico" LogicalName="art/droparrow.ico" />
+    <EmbeddedResource Include="art\expand.ico" LogicalName="art/expand.ico" />
+    <EmbeddedResource Include="art\discord.ico" LogicalName="art/discord.ico" />
+    <EmbeddedResource Include="art\refresh.ico" LogicalName="art/refresh.ico" />
+    <EmbeddedResource Include="art\website.ico" LogicalName="art/website.ico" />
+    <EmbeddedResource Include="art\copy.ico" LogicalName="art/copy.ico" />
+    <EmbeddedResource Include="art\logs.ico" LogicalName="art/logs.ico" />
+    <EmbeddedResource Include="art\folderdelete.ico" LogicalName="art/folderdelete.ico" />
+    <EmbeddedResource Include="art\download.ico" LogicalName="art/download.ico" />
+    <EmbeddedResource Include="windows\adduserwindow.baml" LogicalName="windows/adduserwindow.baml" />
+    <EmbeddedResource Include="art\delete.ico" LogicalName="art/delete.ico" />
+    <EmbeddedResource Include="windows\workshopfileswindow.baml" LogicalName="windows/workshopfileswindow.baml" />
+    <EmbeddedResource Include="windows\worldsaverestorewindow.baml" LogicalName="windows/worldsaverestorewindow.baml" />
+    <EmbeddedResource Include="art\restart.ico" LogicalName="art/restart.ico" />
+    <EmbeddedResource Include="art\zip.ico" LogicalName="art/zip.ico" />
+    <EmbeddedResource Include="art\statuswarning.ico" LogicalName="art/statuswarning.ico" />
+    <EmbeddedResource Include="art\find.ico" LogicalName="art/find.ico" />
+    <EmbeddedResource Include="art\add.ico" LogicalName="art/add.ico" />
+    <EmbeddedResource Include="art\stop.ico" LogicalName="art/stop.ico" />
+    <EmbeddedResource Include="art\cancel.ico" LogicalName="art/cancel.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <Reference Include="PresentationCore" />
+    <Reference Include="WindowsBase" />
+    <Reference Include="System.ValueTuple, Version=4.0.3.0">
+      <HintPath>..\..\latest\System.ValueTuple.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="WPFSharp.Globalizer">
+      <HintPath>..\..\latest\WPFSharp.Globalizer.dll</HintPath>
+    </Reference>
+    <Reference Include="ServerManager.Common">
+      <HintPath>..\..\latest\ServerManager.Common.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.WindowsAPICodePack.Shell">
+      <HintPath>..\..\latest\Microsoft.WindowsAPICodePack.Shell.dll</HintPath>
+    </Reference>
+    <Reference Include="ARKServerManager.Common">
+      <HintPath>..\..\latest\ARKServerManager.Common.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Numerics" />
+    <Reference Include="ServerManager.Plugin.Common">
+      <HintPath>..\..\latest\ServerManager.Plugin.Common.dll</HintPath>
+    </Reference>
+    <Reference Include="NLog">
+      <HintPath>..\..\latest\NLog.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Xml" />
+    <Reference Include="ServerManager.Discord">
+      <HintPath>..\..\latest\ServerManager.Discord.dll</HintPath>
+    </Reference>
+    <Reference Include="ArkData">
+      <HintPath>..\..\latest\ArkData.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Windows.Interactivity">
+      <HintPath>..\..\latest\System.Windows.Interactivity.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Core" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="EO.Wpf">
+      <HintPath>..\..\latest\EO.Wpf.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Win32.TaskScheduler">
+      <HintPath>..\..\latest\Microsoft.Win32.TaskScheduler.dll</HintPath>
+    </Reference>
+    <Reference Include="QueryMaster">
+      <HintPath>..\..\latest\QueryMaster.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Runtime.Serialization" />
+    <Reference Include="Microsoft.Bcl.AsyncInterfaces">
+      <HintPath>..\..\latest\Microsoft.Bcl.AsyncInterfaces.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Threading.Tasks.Extensions">
+      <HintPath>..\..\latest\System.Threading.Tasks.Extensions.dll</HintPath>
+    </Reference>
+    <Reference Include="TinyCsvParser">
+      <HintPath>..\..\latest\TinyCsvParser.dll</HintPath>
+    </Reference>
+    <Reference Include="NeXt.Vdf">
+      <HintPath>..\..\latest\NeXt.Vdf.dll</HintPath>
+    </Reference>
+    <Reference Include="Newtonsoft.Json">
+      <HintPath>..\..\latest\Newtonsoft.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Threading.Tasks.Dataflow">
+      <HintPath>..\..\latest\System.Threading.Tasks.Dataflow.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="DotNetZip">
+      <HintPath>..\..\latest\DotNetZip.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+</Project>

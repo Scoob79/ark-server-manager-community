@@ -1,0 +1,25 @@
+{
+  "environment": "preprod",
+  "build_date": "2026-12-05",
+  "build_version": "v1.0.3",
+  "production": {
+    "build_version": "v1.0.3",
+    "build_date": "2026-12-05"
+  },
+  "versions": {
+    "rapport-faisabilite.md": "v1.0.2"
+  },
+  "backups": {},
+  "changelog": {
+    "Version globale": [
+      "v1.0.3 - Publication communautaire de la version ASM 1.1.449.1 avec indexation de la liste des mods (05/12/2026).",
+      "v1.0.1 - Correction des projets WPF et validation de la recompilation ASM (05/12/2026).",
+      "v1.0.0 - Étude initiale de faisabilité de maintenance d'ARK Server Manager (05/12/2026)."
+    ],
+    "rapport-faisabilite.md": [
+      "v1.0.2 - Documentation de l'optimisation ciblée de l'affichage des mods et de sa compilation (05/12/2026).",
+      "v1.0.1 - Mise à jour du rapport après compilation réussie du projet décompilé et du projet ASM source (05/12/2026).",
+      "v1.0.0 - Rapport initial couvrant l'analyse du dépôt, la décompilation et les essais de compilation (05/12/2026)."
+    ]
+  }
+}

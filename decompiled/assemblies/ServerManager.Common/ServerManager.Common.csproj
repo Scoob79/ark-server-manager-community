@@ -1,0 +1,72 @@
+<Project Sdk="Microsoft.NET.Sdk.WindowsDesktop">
+  <PropertyGroup>
+    <AssemblyName>ServerManager.Common</AssemblyName>
+    <GenerateAssemblyInfo>False</GenerateAssemblyInfo>
+    <UseWPF>True</UseWPF>
+    <TargetFramework>net462</TargetFramework>
+  </PropertyGroup>
+  <PropertyGroup>
+    <LangVersion>12.0</LangVersion>
+    <AllowUnsafeBlocks>True</AllowUnsafeBlocks>
+  </PropertyGroup>
+  <PropertyGroup>
+    <RootNamespace />
+  </PropertyGroup>
+  <ItemGroup>
+    <None Remove="controls\checkboxandtextblock.baml" />
+    <None Remove="controls\annotatedcheckboxandfloatslider.baml" />
+    <None Remove="controls\annotatedcheckboxandlongslider.baml" />
+    <None Remove="controls\annotatedslider.baml" />
+    <None Remove="controls\annotatedcheckboxandintegerslider.baml" />
+    <None Remove="controls\annotatedintslider.baml" />
+    <EmbeddedResource Include="controls\checkboxandtextblock.baml" LogicalName="controls/checkboxandtextblock.baml" />
+    <EmbeddedResource Include="controls\annotatedcheckboxandfloatslider.baml" LogicalName="controls/annotatedcheckboxandfloatslider.baml" />
+    <EmbeddedResource Include="controls\annotatedcheckboxandlongslider.baml" LogicalName="controls/annotatedcheckboxandlongslider.baml" />
+    <EmbeddedResource Include="controls\annotatedslider.baml" LogicalName="controls/annotatedslider.baml" />
+    <EmbeddedResource Include="controls\annotatedcheckboxandintegerslider.baml" LogicalName="controls/annotatedcheckboxandintegerslider.baml" />
+    <EmbeddedResource Include="controls\annotatedintslider.baml" LogicalName="controls/annotatedintslider.baml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Reference Include="PresentationCore" />
+    <Reference Include="System.Xml" />
+    <Reference Include="WindowsFirewallHelper">
+      <HintPath>..\..\..\latest\WindowsFirewallHelper.dll</HintPath>
+    </Reference>
+    <Reference Include="Newtonsoft.Json">
+      <HintPath>..\..\..\latest\Newtonsoft.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="NLog">
+      <HintPath>..\..\..\latest\NLog.dll</HintPath>
+    </Reference>
+    <Reference Include="System.DirectoryServices" />
+    <Reference Include="System.Management" />
+    <Reference Include="System.Numerics" />
+    <Reference Include="System.DirectoryServices.AccountManagement" />
+    <Reference Include="System.ValueTuple">
+      <HintPath>..\..\..\latest\System.ValueTuple.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Win32.TaskScheduler">
+      <HintPath>..\..\..\latest\Microsoft.Win32.TaskScheduler.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Threading.Tasks.Extensions">
+      <HintPath>..\..\..\latest\System.Threading.Tasks.Extensions.dll</HintPath>
+    </Reference>
+    <Reference Include="System.ServiceModel" />
+    <Reference Include="WindowsBase" />
+    <Reference Include="DotNetZip">
+      <HintPath>..\..\..\latest\DotNetZip.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Runtime.Serialization" />
+    <Reference Include="NeXt.Vdf">
+      <HintPath>..\..\..\latest\NeXt.Vdf.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Bcl.AsyncInterfaces">
+      <HintPath>..\..\..\latest\Microsoft.Bcl.AsyncInterfaces.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Threading.Tasks.Dataflow">
+      <HintPath>..\..\..\latest\System.Threading.Tasks.Dataflow.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Core" />
+    <Reference Include="System.IO.Compression.FileSystem" />
+  </ItemGroup>
+</Project>
